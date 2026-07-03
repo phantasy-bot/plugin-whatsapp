@@ -1,0 +1,41 @@
+{
+  "name": "@phantasy/plugin-whatsapp",
+  "version": "0.1.0-beta",
+  "description": "WhatsApp Business Cloud messaging integration plugin for Phantasy companions.",
+  "displayName": "WhatsApp",
+  "main": "./dist/index.js",
+  "workspace": "business",
+  "extensionKind": "integration",
+  "category": "messaging",
+  "tags": [
+    "whatsapp",
+    "messaging",
+    "meta",
+    "business"
+  ],
+  "permissions": [
+    "internet"
+  ],
+  "dependencies": [],
+  "adminSurface": {
+    "tabId": "whatsapp",
+    "label": "WhatsApp",
+    "workspace": "business",
+    "kind": "generic",
+    "keywords": [
+      "whatsapp",
+      "messaging",
+      "meta",
+      "business"
+    ]
+  },
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true
+      }
+    }
+  }
+}

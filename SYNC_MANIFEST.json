@@ -1,0 +1,87 @@
+{
+  "slug": "plugin-whatsapp",
+  "packageName": "@phantasy/plugin-whatsapp",
+  "displayName": "WhatsApp",
+  "description": "WhatsApp Business Cloud messaging integration plugin for Phantasy companions.",
+  "workspace": "business",
+  "extensionKind": "integration",
+  "category": "messaging",
+  "tags": [
+    "whatsapp",
+    "messaging",
+    "meta",
+    "business"
+  ],
+  "permissions": [
+    "internet"
+  ],
+  "dependencies": [],
+  "visibility": "public",
+  "repoUrl": "https://github.com/phantasy-bot/plugin-whatsapp",
+  "sourceOfTruth": "monorepo",
+  "sourceOwner": "monorepo",
+  "sourcePayload": "source-extract",
+  "syncMode": "source-extract",
+  "phase": "source-extracted",
+  "sourceExtract": {
+    "packageDependencies": {
+      "@chat-adapter/whatsapp": "^4.32.0"
+    },
+    "files": [
+      {
+        "sourcePath": "src/first-party-plugins/plugin-whatsapp/index.ts",
+        "targetPath": "src/index.ts"
+      },
+      {
+        "sourcePath": "src/first-party-plugins/plugin-whatsapp/whatsapp-plugin.ts",
+        "targetPath": "src/whatsapp-plugin.ts"
+      }
+    ]
+  },
+  "repoExists": true,
+  "npmPublished": false,
+  "runtimeLoadMode": "git",
+  "monorepoPackageStatus": "removed",
+  "phantasy": {
+    "displayName": "WhatsApp",
+    "category": "messaging",
+    "tags": [
+      "whatsapp",
+      "messaging",
+      "meta",
+      "business"
+    ],
+    "workspace": "business",
+    "extensionKind": "integration",
+    "permissions": [
+      "internet"
+    ],
+    "pluginDependencies": [],
+    "platforms": [
+      "node"
+    ],
+    "productionReady": false,
+    "adminSurface": {
+      "tabId": "whatsapp",
+      "label": "WhatsApp",
+      "workspace": "business",
+      "kind": "generic",
+      "keywords": [
+        "whatsapp",
+        "messaging",
+        "meta",
+        "business"
+      ]
+    },
+    "configSchema": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    }
+  },
+  "exportedAt": "2026-07-03T03:20:02.646Z"
+}
