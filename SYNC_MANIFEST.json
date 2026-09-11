@@ -35,6 +35,30 @@
       {
         "sourcePath": "src/first-party-plugins/plugin-whatsapp/whatsapp-plugin.ts",
         "targetPath": "src/whatsapp-plugin.ts"
+      },
+      {
+        "sourcePath": "src/first-party-plugins/plugin-whatsapp/whatsapp-plugin-endpoints.ts",
+        "targetPath": "src/whatsapp-plugin-endpoints.ts"
+      },
+      {
+        "sourcePath": "src/first-party-plugins/plugin-whatsapp/whatsapp-integration.ts",
+        "targetPath": "src/whatsapp-integration.ts"
+      },
+      {
+        "sourcePath": "src/first-party-plugins/plugin-whatsapp/runtime/config-helpers.ts",
+        "targetPath": "src/runtime/config-helpers.ts"
+      },
+      {
+        "sourcePath": "src/first-party-plugins/plugin-whatsapp/runtime/whatsapp-bot-service.ts",
+        "targetPath": "src/runtime/whatsapp-bot-service.ts"
+      },
+      {
+        "sourcePath": "src/first-party-plugins/plugin-whatsapp/runtime/whatsapp-plugin-config.ts",
+        "targetPath": "src/runtime/whatsapp-plugin-config.ts"
+      },
+      {
+        "sourcePath": "src/first-party-plugins/plugin-whatsapp/runtime/whatsapp-thread-helpers.ts",
+        "targetPath": "src/runtime/whatsapp-thread-helpers.ts"
       }
     ]
   },
@@ -83,5 +107,5 @@
       }
     }
   },
-  "exportedAt": "2026-07-03T03:20:02.646Z"
+  "exportedAt": "2026-09-11T21:58:05.163Z"
 }

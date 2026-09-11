@@ -1,6 +1,6 @@
 {
   "name": "@phantasy/plugin-whatsapp",
-  "version": "0.1.0-beta",
+  "version": "0.1.17-beta",
   "description": "WhatsApp Business Cloud messaging integration plugin for Phantasy companions.",
   "displayName": "WhatsApp",
   "main": "./dist/index.js",
